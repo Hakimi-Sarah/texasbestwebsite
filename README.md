@@ -1,5 +1,3 @@
-# Texas Best Biel – Website
+# Umgezogen
 
-Öffentliche Website von Texas Best, Unterer Quai 76, 2502 Biel/Bienne.
-
-`index.html` wird automatisch erzeugt. Bitte nicht von Hand ändern, sonst gehen die Änderungen beim nächsten Aktualisieren verloren.
+Die Website von Texas Best Biel liegt jetzt unter https://texasbestbiel.github.io/ (Repo `texasbestbiel/texasbestbiel.github.io`). Diese Seite leitet nur noch dorthin weiter.
