@@ -208,20 +208,8 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
 .legal p{margin-bottom:10px;font-size:.95rem;max-width:52ch}
 .fine{margin-top:22px;font-family:var(--label);font-weight:600;letter-spacing:.12em;text-transform:uppercase}
 
-/* ---------- Pacos mischen ---------- */
-.mix{margin-top:30px;padding-top:24px;border-top:3px solid var(--ink)}
-.mix h3{justify-self:start;font-family:var(--display);font-weight:400;font-size:1.6rem;text-transform:uppercase;letter-spacing:.02em;border-bottom:3px solid var(--red-hot)}
-.mix .sizes{margin-top:0}
-.mix-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 36px}
-.mix-group{grid-column:1 / -1;font-family:var(--label);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:12px 0 0}
-.mix-row{display:grid;grid-template-columns:1fr auto 4.2rem;gap:10px;align-items:center;padding:7px 0;border-bottom:2px dotted var(--line)}
-.mix-name{font-family:var(--label);font-weight:600;font-size:1.15rem;letter-spacing:.03em;text-transform:uppercase}
-.mix-line{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;color:var(--muted)}
-.mix-row.on .mix-line{color:var(--ink)}
-.mix-row.on .mix-name{color:var(--red-hot)}
-.ci-qty button:disabled{opacity:.3;cursor:default}
+.lead-note{margin:-12px 0 22px}
 .mix .opt.plus{border-top:0;margin-top:0;padding-top:0}
-@media (max-width:400px){.mix-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -250,21 +238,14 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
 <section class="panel" id="pacos">
   <h2>Pacos</h2>
   <p class="brush sm"><span data-fr="Touche un prix pour l'ajouter au panier." data-it="Tocca un prezzo e finisce nel carrello.">Tippe auf einen Preis und er landet im Warenkorb.</span></p>
+  <p class="note lead-note" data-fr="Tu peux mélanger les sortes, par exemple 1 Texas et 1 Mexicana. Chaque sorte est calculée selon son prix sur la carte : 2 ou 3 de la même sorte comptent automatiquement au prix à 2 ou à 3." data-it="Puoi mescolare i gusti, per esempio 1 Texas e 1 Mexicana. Ogni gusto è calcolato secondo il suo prezzo nel menu: 2 o 3 dello stesso gusto contano automaticamente al prezzo da 2 o da 3.">Du kannst Sorten mischen, zum Beispiel 1 Texas und 1 Mexicana. Jede Sorte wird nach ihrem Preis auf der Karte berechnet: 2 oder 3 der gleichen Sorte zählen automatisch zum 2er- bzw. 3er-Preis.</p>
   <div class="cols">
-    <div><div class="group"><h3 class="u-red">Classical</h3><div class="row head c3"><span></span><span class="col"><b class="dot d1">1</b><span data-fr="1 paco">1 Paco</span></span><span class="col"><b class="dot d2">2</b><span data-fr="2 pacos">2 Pacos</span></span><span class="col"><b class="dot d3">3</b><span data-fr="3 pacos">3 Pacos</span></span></div><div class="row c3"><span class="name">Mexicana<span class="desc" data-fr="Au poulet" data-it="Con pollo">Mit Poulet</span></span><button type="button" class="price add" data-n="Paco Mexicana · 1 Stück" data-p="7.50" aria-label="Paco Mexicana · 1 Stück, CHF 7.50">7.50</button><button type="button" class="price add" data-n="Paco Mexicana · 2 Stück" data-p="14.00" aria-label="Paco Mexicana · 2 Stück, CHF 14.00">14.00</button><button type="button" class="price add" data-n="Paco Mexicana · 3 Stück" data-p="20.00" aria-label="Paco Mexicana · 3 Stück, CHF 20.00">20.00</button></div><div class="row c3"><span class="name">Texas<span class="desc" data-fr="À la viande hachée" data-it="Con carne macinata di manzo">Mit Rinderhack</span></span><button type="button" class="price add" data-n="Paco Texas · 1 Stück" data-p="8.50" aria-label="Paco Texas · 1 Stück, CHF 8.50">8.50</button><button type="button" class="price add" data-n="Paco Texas · 2 Stück" data-p="16.00" aria-label="Paco Texas · 2 Stück, CHF 16.00">16.00</button><button type="button" class="price add" data-n="Paco Texas · 3 Stück" data-p="23.50" aria-label="Paco Texas · 3 Stück, CHF 23.50">23.50</button></div><div class="row c3"><span class="name">Guadalajara<span class="desc" data-fr="À l&#x27;agneau" data-it="Con agnello">Mit Lammfleisch</span></span><button type="button" class="price add" data-n="Paco Guadalajara · 1 Stück" data-p="9.50" aria-label="Paco Guadalajara · 1 Stück, CHF 9.50">9.50</button><button type="button" class="price add" data-n="Paco Guadalajara · 2 Stück" data-p="18.00" aria-label="Paco Guadalajara · 2 Stück, CHF 18.00">18.00</button><button type="button" class="price add" data-n="Paco Guadalajara · 3 Stück" data-p="26.00" aria-label="Paco Guadalajara · 3 Stück, CHF 26.00">26.00</button></div></div><div class="group"><h3 class="u-red">Exotics</h3><div class="row head c3"><span></span><span class="col"><b class="dot d1">1</b><span data-fr="1 paco">1 Paco</span></span><span class="col"><b class="dot d2">2</b><span data-fr="2 pacos">2 Pacos</span></span><span class="col"><b class="dot d3">3</b><span data-fr="3 pacos">3 Pacos</span></span></div><div class="row c3"><span class="name">Shanghai<span class="desc" data-fr="Au poulet teriyaki" data-it="Con pollo teriyaki">Mit Poulet Teriyaki</span></span><button type="button" class="price add" data-n="Paco Shanghai · 1 Stück" data-p="7.90" aria-label="Paco Shanghai · 1 Stück, CHF 7.90">7.90</button><button type="button" class="price add" data-n="Paco Shanghai · 2 Stück" data-p="15.00" aria-label="Paco Shanghai · 2 Stück, CHF 15.00">15.00</button><button type="button" class="price add" data-n="Paco Shanghai · 3 Stück" data-p="21.00" aria-label="Paco Shanghai · 3 Stück, CHF 21.00">21.00</button></div><div class="row c3"><span class="name">Istanbul<span class="desc" data-fr="Au sucuk et à la feta" data-it="Con sucuk e feta">Mit Sucuk und Feta</span></span><button type="button" class="price add" data-n="Paco Istanbul · 1 Stück" data-p="7.50" aria-label="Paco Istanbul · 1 Stück, CHF 7.50">7.50</button><button type="button" class="price add" data-n="Paco Istanbul · 2 Stück" data-p="14.00" aria-label="Paco Istanbul · 2 Stück, CHF 14.00">14.00</button><button type="button" class="price add" data-n="Paco Istanbul · 3 Stück" data-p="20.50" aria-label="Paco Istanbul · 3 Stück, CHF 20.50">20.50</button></div><div class="row c3"><span class="name">Oslo<span class="desc" data-fr="Au saumon" data-it="Con salmone">Mit Lachs</span></span><button type="button" class="price add" data-n="Paco Oslo · 1 Stück" data-p="8.50" aria-label="Paco Oslo · 1 Stück, CHF 8.50">8.50</button><button type="button" class="price add" data-n="Paco Oslo · 2 Stück" data-p="16.00" aria-label="Paco Oslo · 2 Stück, CHF 16.00">16.00</button><button type="button" class="price add" data-n="Paco Oslo · 3 Stück" data-p="23.50" aria-label="Paco Oslo · 3 Stück, CHF 23.50">23.50</button></div></div></div>
-    <div><div class="group"><h3 class="u-green">Vegetarian</h3><div class="row head c3"><span></span><span class="col"><b class="dot d1">1</b><span data-fr="1 paco">1 Paco</span></span><span class="col"><b class="dot d2">2</b><span data-fr="2 pacos">2 Pacos</span></span><span class="col"><b class="dot d3">3</b><span data-fr="3 pacos">3 Pacos</span></span></div><div class="row c3"><span class="name">London<span class="desc" data-fr="Aux épinards" data-it="Con spinaci">Mit Spinat</span></span><button type="button" class="price add" data-n="Paco London · 1 Stück" data-p="6.50" aria-label="Paco London · 1 Stück, CHF 6.50">6.50</button><button type="button" class="price add" data-n="Paco London · 2 Stück" data-p="12.50" aria-label="Paco London · 2 Stück, CHF 12.50">12.50</button><button type="button" class="price add" data-n="Paco London · 3 Stück" data-p="18.00" aria-label="Paco London · 3 Stück, CHF 18.00">18.00</button></div><div class="row c3"><span class="name">Athen<span class="desc" data-fr="Aux aubergines" data-it="Con melanzane">Mit Auberginen</span></span><button type="button" class="price add" data-n="Paco Athen · 1 Stück" data-p="6.90" aria-label="Paco Athen · 1 Stück, CHF 6.90">6.90</button><button type="button" class="price add" data-n="Paco Athen · 2 Stück" data-p="13.00" aria-label="Paco Athen · 2 Stück, CHF 13.00">13.00</button><button type="button" class="price add" data-n="Paco Athen · 3 Stück" data-p="19.00" aria-label="Paco Athen · 3 Stück, CHF 19.00">19.00</button></div><div class="row c3"><span class="name">Beirut<span class="desc" data-fr="Aux falafels" data-it="Con falafel">Mit Falafel</span></span><button type="button" class="price add" data-n="Paco Beirut · 1 Stück" data-p="6.90" aria-label="Paco Beirut · 1 Stück, CHF 6.90">6.90</button><button type="button" class="price add" data-n="Paco Beirut · 2 Stück" data-p="13.00" aria-label="Paco Beirut · 2 Stück, CHF 13.00">13.00</button><button type="button" class="price add" data-n="Paco Beirut · 3 Stück" data-p="19.00" aria-label="Paco Beirut · 3 Stück, CHF 19.00">19.00</button></div></div>
+    <div><div class="group"><h3 class="u-red">Classical</h3><div class="row head c3"><span></span><span class="col"><b class="dot d1">1</b><span data-fr="1 paco">1 Paco</span></span><span class="col"><b class="dot d2">2</b><span data-fr="2 pacos">2 Pacos</span></span><span class="col"><b class="dot d3">3</b><span data-fr="3 pacos">3 Pacos</span></span></div><div class="row c3"><span class="name">Mexicana<span class="desc" data-fr="Au poulet" data-it="Con pollo">Mit Poulet</span></span><button type="button" class="price add" data-paco="Mexicana" data-count="1" aria-label="Paco Mexicana · 1 Stück, CHF 7.50">7.50</button><button type="button" class="price add" data-paco="Mexicana" data-count="2" aria-label="Paco Mexicana · 2 Stück, CHF 14.00">14.00</button><button type="button" class="price add" data-paco="Mexicana" data-count="3" aria-label="Paco Mexicana · 3 Stück, CHF 20.00">20.00</button></div><div class="row c3"><span class="name">Texas<span class="desc" data-fr="À la viande hachée" data-it="Con carne macinata di manzo">Mit Rinderhack</span></span><button type="button" class="price add" data-paco="Texas" data-count="1" aria-label="Paco Texas · 1 Stück, CHF 8.50">8.50</button><button type="button" class="price add" data-paco="Texas" data-count="2" aria-label="Paco Texas · 2 Stück, CHF 16.00">16.00</button><button type="button" class="price add" data-paco="Texas" data-count="3" aria-label="Paco Texas · 3 Stück, CHF 23.50">23.50</button></div><div class="row c3"><span class="name">Guadalajara<span class="desc" data-fr="À l&#x27;agneau" data-it="Con agnello">Mit Lammfleisch</span></span><button type="button" class="price add" data-paco="Guadalajara" data-count="1" aria-label="Paco Guadalajara · 1 Stück, CHF 9.50">9.50</button><button type="button" class="price add" data-paco="Guadalajara" data-count="2" aria-label="Paco Guadalajara · 2 Stück, CHF 18.00">18.00</button><button type="button" class="price add" data-paco="Guadalajara" data-count="3" aria-label="Paco Guadalajara · 3 Stück, CHF 26.00">26.00</button></div></div><div class="group"><h3 class="u-red">Exotics</h3><div class="row head c3"><span></span><span class="col"><b class="dot d1">1</b><span data-fr="1 paco">1 Paco</span></span><span class="col"><b class="dot d2">2</b><span data-fr="2 pacos">2 Pacos</span></span><span class="col"><b class="dot d3">3</b><span data-fr="3 pacos">3 Pacos</span></span></div><div class="row c3"><span class="name">Shanghai<span class="desc" data-fr="Au poulet teriyaki" data-it="Con pollo teriyaki">Mit Poulet Teriyaki</span></span><button type="button" class="price add" data-paco="Shanghai" data-count="1" aria-label="Paco Shanghai · 1 Stück, CHF 7.90">7.90</button><button type="button" class="price add" data-paco="Shanghai" data-count="2" aria-label="Paco Shanghai · 2 Stück, CHF 15.00">15.00</button><button type="button" class="price add" data-paco="Shanghai" data-count="3" aria-label="Paco Shanghai · 3 Stück, CHF 21.00">21.00</button></div><div class="row c3"><span class="name">Istanbul<span class="desc" data-fr="Au sucuk et à la feta" data-it="Con sucuk e feta">Mit Sucuk und Feta</span></span><button type="button" class="price add" data-paco="Istanbul" data-count="1" aria-label="Paco Istanbul · 1 Stück, CHF 7.50">7.50</button><button type="button" class="price add" data-paco="Istanbul" data-count="2" aria-label="Paco Istanbul · 2 Stück, CHF 14.00">14.00</button><button type="button" class="price add" data-paco="Istanbul" data-count="3" aria-label="Paco Istanbul · 3 Stück, CHF 20.50">20.50</button></div><div class="row c3"><span class="name">Oslo<span class="desc" data-fr="Au saumon" data-it="Con salmone">Mit Lachs</span></span><button type="button" class="price add" data-paco="Oslo" data-count="1" aria-label="Paco Oslo · 1 Stück, CHF 8.50">8.50</button><button type="button" class="price add" data-paco="Oslo" data-count="2" aria-label="Paco Oslo · 2 Stück, CHF 16.00">16.00</button><button type="button" class="price add" data-paco="Oslo" data-count="3" aria-label="Paco Oslo · 3 Stück, CHF 23.50">23.50</button></div></div></div>
+    <div><div class="group"><h3 class="u-green">Vegetarian</h3><div class="row head c3"><span></span><span class="col"><b class="dot d1">1</b><span data-fr="1 paco">1 Paco</span></span><span class="col"><b class="dot d2">2</b><span data-fr="2 pacos">2 Pacos</span></span><span class="col"><b class="dot d3">3</b><span data-fr="3 pacos">3 Pacos</span></span></div><div class="row c3"><span class="name">London<span class="desc" data-fr="Aux épinards" data-it="Con spinaci">Mit Spinat</span></span><button type="button" class="price add" data-paco="London" data-count="1" aria-label="Paco London · 1 Stück, CHF 6.50">6.50</button><button type="button" class="price add" data-paco="London" data-count="2" aria-label="Paco London · 2 Stück, CHF 12.50">12.50</button><button type="button" class="price add" data-paco="London" data-count="3" aria-label="Paco London · 3 Stück, CHF 18.00">18.00</button></div><div class="row c3"><span class="name">Athen<span class="desc" data-fr="Aux aubergines" data-it="Con melanzane">Mit Auberginen</span></span><button type="button" class="price add" data-paco="Athen" data-count="1" aria-label="Paco Athen · 1 Stück, CHF 6.90">6.90</button><button type="button" class="price add" data-paco="Athen" data-count="2" aria-label="Paco Athen · 2 Stück, CHF 13.00">13.00</button><button type="button" class="price add" data-paco="Athen" data-count="3" aria-label="Paco Athen · 3 Stück, CHF 19.00">19.00</button></div><div class="row c3"><span class="name">Beirut<span class="desc" data-fr="Aux falafels" data-it="Con falafel">Mit Falafel</span></span><button type="button" class="price add" data-paco="Beirut" data-count="1" aria-label="Paco Beirut · 1 Stück, CHF 6.90">6.90</button><button type="button" class="price add" data-paco="Beirut" data-count="2" aria-label="Paco Beirut · 2 Stück, CHF 13.00">13.00</button><button type="button" class="price add" data-paco="Beirut" data-count="3" aria-label="Paco Beirut · 3 Stück, CHF 19.00">19.00</button></div></div>
       <p class="extra"><b>Guacamole</b> <button type="button" class="price add" data-n="Guacamole extra" data-p="1.00" aria-label="Guacamole extra, CHF 1.00">+ 1.–</button></p>
       <p class="note" data-fr="Tous les pacos sont préparés avec coriandre fraîche, oignons rouges, salade, citron vert et mini-tortillas." data-it="Tutti i pacos sono preparati con coriandolo fresco, cipolla rossa, insalata, lime e mini tortillas.">Alle Pacos werden mit frischem Koriander, roten Zwiebeln, Salat, Limette und Mini-Tortillas zubereitet.</p>
     </div>
   </div>
-  <form id="pm" class="builder mix">
-    <h3 class="u-red" data-fr="Mélange tes pacos" data-it="Mescola i tuoi pacos">Misch deine Pacos</h3>
-    <p class="note" data-fr="Choisis le nombre pour chaque sorte, par exemple 1 Texas et 1 Mexicana. Chaque sorte est calculée selon son prix sur la carte." data-it="Scegli il numero per ogni gusto, per esempio 1 Texas e 1 Mexicana. Ogni gusto è calcolato secondo il suo prezzo nel menu.">Wähl die Anzahl pro Sorte, zum Beispiel 1 Texas und 1 Mexicana. Jede Sorte wird nach ihrem Preis auf der Karte berechnet.</p>
-    <div class="mix-list"><p class="mix-group">Classical</p><div class="mix-row" data-name="Mexicana"><span class="mix-name">Mexicana</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Mexicana">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Mexicana">+</button></span><span class="mix-line">–</span></div><div class="mix-row" data-name="Texas"><span class="mix-name">Texas</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Texas">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Texas">+</button></span><span class="mix-line">–</span></div><div class="mix-row" data-name="Guadalajara"><span class="mix-name">Guadalajara</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Guadalajara">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Guadalajara">+</button></span><span class="mix-line">–</span></div><p class="mix-group">Exotics</p><div class="mix-row" data-name="Shanghai"><span class="mix-name">Shanghai</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Shanghai">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Shanghai">+</button></span><span class="mix-line">–</span></div><div class="mix-row" data-name="Istanbul"><span class="mix-name">Istanbul</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Istanbul">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Istanbul">+</button></span><span class="mix-line">–</span></div><div class="mix-row" data-name="Oslo"><span class="mix-name">Oslo</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Oslo">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Oslo">+</button></span><span class="mix-line">–</span></div><p class="mix-group">Vegetarian</p><div class="mix-row" data-name="London"><span class="mix-name">London</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger London">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr London">+</button></span><span class="mix-line">–</span></div><div class="mix-row" data-name="Athen"><span class="mix-name">Athen</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Athen">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Athen">+</button></span><span class="mix-line">–</span></div><div class="mix-row" data-name="Beirut"><span class="mix-name">Beirut</span><span class="ci-qty"><button type="button" class="mm" aria-label="Weniger Beirut">−</button><b>0</b><button type="button" class="mp" aria-label="Mehr Beirut">+</button></span><span class="mix-line">–</span></div></div>
-    <label class="opt plus"><input type="checkbox" id="pm-guac"><span data-fr="Avec guacamole + 1.–" data-it="Con guacamole + 1.–">Mit Guacamole + 1.–</span></label>
-    <p id="pm-err" class="err" role="alert"></p>
-    <button type="submit" class="btn-add"><span data-fr="Ajouter les pacos" data-it="Aggiungi i pacos">Pacos in den Warenkorb</span> · <span id="pm-price">0.00</span></button>
-  </form>
 </section>
 
 <section class="panel" id="burrito">
@@ -392,7 +373,7 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
     $('lang-fr').setAttribute('aria-pressed', String(l === 'fr'));
     $('lang-it').setAttribute('aria-pressed', String(l === 'it'));
     try { localStorage.setItem('tb-lang', l); } catch (e) {}
-    fillTimes(); burritoUpdate(); pacoUpdate(); render();
+    fillTimes(); burritoUpdate(); render();
   }
   $('lang-de').addEventListener('click', function () { setLang('de'); });
   $('lang-fr').addEventListener('click', function () { setLang('fr'); });
@@ -401,8 +382,21 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
   /* ---------- Warenkorb ---------- */
   var cart = [];
   try { cart = JSON.parse(localStorage.getItem('tb-cart') || '[]'); } catch (e) { cart = []; }
+  cart = cart.filter(function (i) { return i && i.q > 0 && (i.paco || typeof i.p === 'number'); });
   function money(x) { return x.toFixed(2); }
-  function total() { return cart.reduce(function (s, i) { return s + i.p * i.q; }, 0); }
+  /* Pacos: jede Sorte nach ihrer eigenen Tafel (1, 2, 3 Stück); ab 4 Stück 3er-Preis plus Rest. */
+  var PACOS = {"Mexicana": [7.5, 14.0, 20.0], "Texas": [8.5, 16.0, 23.5], "Guadalajara": [9.5, 18.0, 26.0], "Shanghai": [7.9, 15.0, 21.0], "Istanbul": [7.5, 14.0, 20.5], "Oslo": [8.5, 16.0, 23.5], "London": [6.5, 12.5, 18.0], "Athen": [6.9, 13.0, 19.0], "Beirut": [6.9, 13.0, 19.0]};
+  function sortPrice(name, n) {
+    var p = PACOS[name], full = Math.floor(n / 3), rest = n % 3;
+    return full * p[2] + (rest ? p[rest - 1] : 0);
+  }
+  function linePrice(i) { return i.paco ? sortPrice(i.paco, i.q) : i.p * i.q; }
+  function addPaco(name, n) {
+    var hit = cart.filter(function (i) { return i.paco === name; })[0];
+    if (hit) hit.q += n; else cart.push({ n: 'Paco ' + name, paco: name, q: n });
+    render(true);
+  }
+  function total() { return cart.reduce(function (s, i) { return s + linePrice(i); }, 0); }
   function count() { return cart.reduce(function (s, i) { return s + i.q; }, 0); }
   function addItem(n, p) {
     var hit = cart.filter(function (i) { return i.n === n; })[0];
@@ -423,7 +417,7 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
       minus.addEventListener('click', function () { it.q -= 1; if (it.q < 1) cart.splice(idx, 1); render(); });
       plus.addEventListener('click', function () { it.q += 1; render(); });
       qty.appendChild(minus); qty.appendChild(num); qty.appendChild(plus);
-      var price = document.createElement('span'); price.className = 'ci-price'; price.textContent = money(it.p * it.q);
+      var price = document.createElement('span'); price.className = 'ci-price'; price.textContent = money(linePrice(it));
       li.appendChild(name); li.appendChild(qty); li.appendChild(price);
       list.appendChild(li);
     });
@@ -438,56 +432,10 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
   }
   document.querySelectorAll('button.add').forEach(function (b) {
     b.addEventListener('click', function () {
-      addItem(b.getAttribute('data-n'), parseFloat(b.getAttribute('data-p')));
+      if (b.hasAttribute('data-paco')) addPaco(b.getAttribute('data-paco'), parseInt(b.getAttribute('data-count'), 10));
+      else addItem(b.getAttribute('data-n'), parseFloat(b.getAttribute('data-p')));
       b.classList.remove('hit'); void b.offsetWidth; b.classList.add('hit');
     });
-  });
-
-  /* ---------- Pacos mischen ---------- */
-  /* Jede Sorte wird nach ihrer eigenen Tafel berechnet (1, 2 oder 3 Stück),
-     die Beträge der Sorten werden addiert. Mehr als 3 einer Sorte: 3er-Preise plus Rest. */
-  var PACOS = {"Mexicana": [7.5, 14.0, 20.0], "Texas": [8.5, 16.0, 23.5], "Guadalajara": [9.5, 18.0, 26.0], "Shanghai": [7.9, 15.0, 21.0], "Istanbul": [7.5, 14.0, 20.5], "Oslo": [8.5, 16.0, 23.5], "London": [6.5, 12.5, 18.0], "Athen": [6.9, 13.0, 19.0], "Beirut": [6.9, 13.0, 19.0]};
-  var pm = $('pm'), mixCount = {};
-  var MIXT = { de: 'Wähle mindestens einen Paco.', fr: 'Choisis au moins un paco.', it: 'Scegli almeno un paco.' };
-  function sortPrice(name, n) {
-    var p = PACOS[name], full = Math.floor(n / 3), rest = n % 3;
-    return full * p[2] + (rest ? p[rest - 1] : 0);
-  }
-  function pmPrice() {
-    var sum = 0, any = false;
-    Object.keys(mixCount).forEach(function (k) { if (mixCount[k]) { sum += sortPrice(k, mixCount[k]); any = true; } });
-    return any ? sum + ($('pm-guac').checked ? 1 : 0) : 0;
-  }
-  function pacoUpdate() {
-    pm.querySelectorAll('.mix-row').forEach(function (row) {
-      var k = row.getAttribute('data-name'), n = mixCount[k] || 0;
-      row.querySelector('b').textContent = n;
-      row.querySelector('.mix-line').textContent = n ? money(sortPrice(k, n)) : '–';
-      row.classList.toggle('on', n > 0);
-      row.querySelector('.mm').disabled = n === 0;
-      row.querySelector('.mp').disabled = n >= 9;
-    });
-    $('pm-price').textContent = money(pmPrice());
-  }
-  pm.querySelectorAll('.mix-row').forEach(function (row) {
-    var k = row.getAttribute('data-name');
-    row.querySelector('.mm').addEventListener('click', function () { mixCount[k] = Math.max(0, (mixCount[k] || 0) - 1); $('pm-err').textContent = ''; pacoUpdate(); });
-    row.querySelector('.mp').addEventListener('click', function () { mixCount[k] = Math.min(9, (mixCount[k] || 0) + 1); $('pm-err').textContent = ''; pacoUpdate(); });
-  });
-  pm.addEventListener('change', pacoUpdate);
-  pm.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    var parts = [];
-    pm.querySelectorAll('.mix-row').forEach(function (row) {
-      var k = row.getAttribute('data-name'); if (mixCount[k]) parts.push(mixCount[k] + '× ' + k);
-    });
-    if (!parts.length) { $('pm-err').textContent = MIXT[lang]; return; }
-    var name;
-    if (parts.length === 1) { var k = Object.keys(mixCount).filter(function (x) { return mixCount[x]; })[0]; name = 'Paco ' + k + ' · ' + mixCount[k] + ' Stück'; }
-    else name = 'Pacos · ' + parts.join(' + ');
-    if ($('pm-guac').checked) name += ' · mit Guacamole';
-    addItem(name, pmPrice());
-    mixCount = {}; $('pm-guac').checked = false; pacoUpdate();
   });
 
   /* ---------- Burrito-Baukasten ---------- */
@@ -552,7 +500,7 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
   function message() {
     var lines = ['Neue Abholbestellung – Texas Best', 'Name: ' + $('o-name').value.trim(), 'Telefon: ' + $('o-phone').value.trim(),
       'Abholzeit: ' + $('o-time').value, ''];
-    cart.forEach(function (i) { lines.push(i.q + '× ' + i.n + ' – ' + money(i.p * i.q)); });
+    cart.forEach(function (i) { lines.push(i.q + '× ' + i.n + ' – ' + money(linePrice(i))); });
     lines.push('', 'Total: CHF ' + money(total()), 'Bezahlung bei Abholung');
     var note = $('o-note').value.trim();
     if (note) lines.push('Bemerkung: ' + note);
@@ -609,7 +557,7 @@ footer{font-family:var(--body);font-weight:400;letter-spacing:0;text-transform:n
   /* ---------- Start ---------- */
   var saved = null;
   try { saved = localStorage.getItem('tb-lang'); } catch (e) {}
-  fillTimes(); burritoUpdate(); pacoUpdate(); render();
+  fillTimes(); burritoUpdate(); render();
   if (saved === 'fr' || saved === 'it') setLang(saved);
 })();
 </script>
